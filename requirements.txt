@@ -1,0 +1,12 @@
+# Versions used for the reference results reported in the thesis (30 Nov 2026).
+# In Colab:  !pip install -q -r requirements.txt   then restart the runtime before running.
+# Neural-model MAE varies by about 0.1 dB across library versions and seeds; stage 11
+# reports that variation, so the conclusions do not depend on matching these exactly.
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+torch==2.15.0
+statsmodels==0.15.0
